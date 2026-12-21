@@ -31,15 +31,6 @@ Computer Science student focused on backend development, DSA and Competitive Pro
 <img src="https://skillicons.dev/icons?i=linux,git,docker" />
 </p>
 
----
-
-## Profiles
-
-<p align="center">
-<a href="https://github.com/dishank2933">GitHub</a> • 
-<a href="https://linkedin.com/in/dishank7">LinkedIn</a> • 
-<a href="https://leetcode.com/u/dishank2933/">LeetCode</a> • 
-<a href="https://codeforces.com/profile/dlviradiya">CodeForces</a> • 
 </p>
 
 ---
